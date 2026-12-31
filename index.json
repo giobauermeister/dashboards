@@ -3,100 +3,100 @@
   {
    "id": "aura",
    "name": "Aura",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "about": {
     "en": "Two glowing rings for speed and engine",
     "pt": "Dois anéis luminosos para velocidade e motor"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 110476,
-   "file": "aura-1.0.0.dash",
-   "preview": "aura-1.0.0.jpg"
+   "size": 111930,
+   "file": "aura-1.1.0.dash",
+   "preview": "aura-1.1.0.jpg"
   },
   {
    "id": "chrono",
    "name": "Chrono",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "about": {
     "en": "Classic dials with red needles",
     "pt": "Mostradores clássicos com ponteiros vermelhos"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 115243,
-   "file": "chrono-1.0.0.dash",
-   "preview": "chrono-1.0.0.jpg"
+   "size": 117587,
+   "file": "chrono-1.1.0.dash",
+   "preview": "chrono-1.1.0.jpg"
   },
   {
    "id": "contour",
    "name": "Contour",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "about": {
     "en": "White outlines with a red glow",
     "pt": "Contornos brancos com brilho vermelho"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 162144,
-   "file": "contour-1.1.0.dash",
-   "preview": "contour-1.1.0.jpg"
+   "size": 162252,
+   "file": "contour-1.2.0.dash",
+   "preview": "contour-1.2.0.jpg"
   },
   {
    "id": "drive",
    "name": "Drive",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "about": {
     "en": "One big arc over the road",
     "pt": "Um grande arco sobre a estrada"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 110975,
-   "file": "drive-1.0.0.dash",
-   "preview": "drive-1.0.0.jpg"
+   "size": 113619,
+   "file": "drive-1.1.0.dash",
+   "preview": "drive-1.1.0.jpg"
   },
   {
    "id": "lime",
    "name": "Lime",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "about": {
     "en": "Sand coloured rings with green light",
     "pt": "Anéis cor de areia com luz verde"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 137977,
-   "file": "lime-1.0.0.dash",
-   "preview": "lime-1.0.0.jpg"
+   "size": 139662,
+   "file": "lime-1.1.0.dash",
+   "preview": "lime-1.1.0.jpg"
   },
   {
    "id": "orbit",
    "name": "Orbit",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "about": {
     "en": "Blue dials with needles over a lit road",
     "pt": "Mostradores azuis com ponteiros sobre a estrada iluminada"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 152822,
-   "file": "orbit-1.1.0.dash",
-   "preview": "orbit-1.1.0.jpg"
+   "size": 154582,
+   "file": "orbit-1.2.0.dash",
+   "preview": "orbit-1.2.0.jpg"
   },
   {
    "id": "vector",
    "name": "Vector",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "about": {
     "en": "Angular scales, blue for speed, red for the engine",
     "pt": "Escalas angulares, azul para velocidade, vermelho para o motor"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 121793,
-   "file": "vector-1.2.0.dash",
-   "preview": "vector-1.2.0.jpg"
+   "size": 124546,
+   "file": "vector-1.3.0.dash",
+   "preview": "vector-1.3.0.jpg"
   }
  ]
 }
