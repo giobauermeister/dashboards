@@ -31,16 +31,16 @@
   {
    "id": "contour",
    "name": "Contour",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "about": {
     "en": "White outlines with a red glow",
     "pt": "Contornos brancos com brilho vermelho"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 145597,
-   "file": "contour-1.0.0.dash",
-   "preview": "contour-1.0.0.jpg"
+   "size": 162144,
+   "file": "contour-1.1.0.dash",
+   "preview": "contour-1.1.0.jpg"
   },
   {
    "id": "drive",
@@ -87,16 +87,16 @@
   {
    "id": "vector",
    "name": "Vector",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "about": {
     "en": "Angular scales, blue for speed, red for the engine",
     "pt": "Escalas angulares, azul para velocidade, vermelho para o motor"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 111694,
-   "file": "vector-1.0.0.dash",
-   "preview": "vector-1.0.0.jpg"
+   "size": 123407,
+   "file": "vector-1.1.0.dash",
+   "preview": "vector-1.1.0.jpg"
   }
  ]
 }
