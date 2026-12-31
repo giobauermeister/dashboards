@@ -73,30 +73,30 @@
   {
    "id": "orbit",
    "name": "Orbit",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "about": {
     "en": "Blue dials with needles over a lit road",
     "pt": "Mostradores azuis com ponteiros sobre a estrada iluminada"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 145787,
-   "file": "orbit-1.0.0.dash",
-   "preview": "orbit-1.0.0.jpg"
+   "size": 152822,
+   "file": "orbit-1.1.0.dash",
+   "preview": "orbit-1.1.0.jpg"
   },
   {
    "id": "vector",
    "name": "Vector",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "about": {
     "en": "Angular scales, blue for speed, red for the engine",
     "pt": "Escalas angulares, azul para velocidade, vermelho para o motor"
    },
    "api": 1,
    "screen": "800x480",
-   "size": 123407,
-   "file": "vector-1.1.0.dash",
-   "preview": "vector-1.1.0.jpg"
+   "size": 121793,
+   "file": "vector-1.2.0.dash",
+   "preview": "vector-1.2.0.jpg"
   }
  ]
 }
