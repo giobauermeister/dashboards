@@ -1,0 +1,74 @@
+{
+ "dashboards": [
+  {
+   "id": "aura",
+   "name": "Aura",
+   "version": "1.0.0",
+   "about": {
+    "en": "Two glowing rings for speed and engine",
+    "pt": "Dois anéis luminosos para velocidade e motor"
+   },
+   "api": 1,
+   "screen": "800x480",
+   "size": 110476,
+   "file": "aura-1.0.0.dash",
+   "preview": "aura-1.0.0.jpg"
+  },
+  {
+   "id": "chrono",
+   "name": "Chrono",
+   "version": "1.0.0",
+   "about": {
+    "en": "Classic dials with red needles",
+    "pt": "Mostradores clássicos com ponteiros vermelhos"
+   },
+   "api": 1,
+   "screen": "800x480",
+   "size": 115243,
+   "file": "chrono-1.0.0.dash",
+   "preview": "chrono-1.0.0.jpg"
+  },
+  {
+   "id": "drive",
+   "name": "Drive",
+   "version": "1.0.0",
+   "about": {
+    "en": "One big arc over the road",
+    "pt": "Um grande arco sobre a estrada"
+   },
+   "api": 1,
+   "screen": "800x480",
+   "size": 110975,
+   "file": "drive-1.0.0.dash",
+   "preview": "drive-1.0.0.jpg"
+  },
+  {
+   "id": "night",
+   "name": "Night",
+   "version": "1.0.0",
+   "about": {
+    "en": "Only the speed, for driving at night",
+    "pt": "Só a velocidade, para dirigir à noite"
+   },
+   "api": 1,
+   "screen": "800x480",
+   "size": 21997,
+   "file": "night-1.0.0.dash",
+   "preview": "night-1.0.0.jpg"
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "version": "1.0.0",
+   "about": {
+    "en": "Engine speed bar and four values",
+    "pt": "Barra de rotação e quatro valores"
+   },
+   "api": 1,
+   "screen": "800x480",
+   "size": 24808,
+   "file": "sport-1.0.0.dash",
+   "preview": "sport-1.0.0.jpg"
+  }
+ ]
+}
